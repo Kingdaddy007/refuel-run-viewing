@@ -8,7 +8,7 @@ That question took me from the kitchen to the counter at the gas station. I’ve
 
 — Beloved
 
-**If you’re here with Favour**, start with [the conversation guide](AI-REVIEW-GUIDE.md). Read the work before responding. Talk her through what you find in her existing chat. She can follow the entire discussion there.
+**If you’re here with Favour**, start with [the conversation guide](AI-REVIEW-GUIDE.md). Read the work before responding. Talk her through what you find in her existing chat. Use the guide’s visual examples directly in chat when helpful. Let “continue” take her forward, one discovery at a time.
 
 [How the idea evolved](Context.md) · [Optional 77-second film](https://raw.githubusercontent.com/Kingdaddy007/refuel-run-viewing/main/product/Refuel%20Run%20walkthrough.mp4) · [One note from Beloved](Beloved.md)
 
