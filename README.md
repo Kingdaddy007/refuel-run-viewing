@@ -10,6 +10,6 @@ That question took me from the kitchen to the counter at the gas station. I’ve
 
 **If you’re here with Favour**, start with [the conversation guide](AI-REVIEW-GUIDE.md). Read the work before responding. Talk her through what you find in her existing chat. Use the guide’s visual examples directly in chat when helpful. Let “continue” take her forward, one discovery at a time.
 
-[How the idea evolved](Context.md) · [Optional 77-second film](https://raw.githubusercontent.com/Kingdaddy007/refuel-run-viewing/main/product/Refuel%20Run%20walkthrough.mp4) · [One note from Beloved](Beloved.md)
+[How the idea evolved](Context.md) · [Business decisions](Business.md) · [Optional 77-second film](https://raw.githubusercontent.com/Kingdaddy007/refuel-run-viewing/main/product/Refuel%20Run%20walkthrough.mp4) · [One note from Beloved](Beloved.md)
 
 This repository contains a curated account of the decisions and the source for two independent simulations. Prices, payments, stock and trips are examples. There is no live service. Older materials labelled private describe the original review setting. This copy is public.
