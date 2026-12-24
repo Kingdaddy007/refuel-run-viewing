@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refuel Run · Phone preview</title>
+<style>
+@font-face{font-family:Geist;src:url(assets/Geist.ttf)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-content:center;background:radial-gradient(ellipse at 60% 13%,#1b2335,#090b11 69%);color:#e1e8f7;font:14px Geist,system-ui,sans-serif}
+main{display:grid;justify-items:center;gap:14px;padding:16px}
+iframe{width:min(390px,100vw);height:min(844px,calc(100dvh - 92px));border:0;border-radius:32px;box-shadow:0 0 0 1px #7689ab52,0 16px 86px #000b;background:#0c111d}
+iframe.small{width:min(320px,100vw);height:min(700px,calc(100dvh - 92px))}
+nav{display:flex;align-items:center;gap:18px}
+a,button{color:inherit;font:inherit;text-decoration:none;min-height:44px;display:flex;align-items:center;justify-content:center}
+button{cursor:pointer;border:1px solid #ffffff24;border-radius:44px;background:#ffffff0a;padding:0 18px}
+a:hover,button:hover{color:white;text-decoration:underline}
+@media(max-width:510px){main{padding:0}nav{display:none}iframe{width:100vw!important;height:100dvh!important;border-radius:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<main>
+<iframe title="Interactive Refuel Run phone preview" src="Refuel%20Run.html" allow="fullscreen"></iframe>
+<nav aria-label="Review size"><button type="button">Try a smaller phone</button><a href="Refuel%20Run.html">Full width ↗</a></nav>
+</main>
+<script>
+const screenFrame=document.querySelector('iframe');
+document.querySelector('button').onclick=function(){
+ const small=screenFrame.classList.toggle('small');
+ this.textContent=small?'Use regular phone size':'Try a smaller phone'
+};
+</script>
+</body>
+</html>

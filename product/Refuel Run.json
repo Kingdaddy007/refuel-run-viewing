@@ -1,0 +1,513 @@
+{
+  "title": "Refuel Run | Who makes the trip?",
+  "edition": "23 December 2026",
+  "format_version": "1.0",
+  "language": "en-NG",
+  "purpose": "A private product study for the founder. The open decision is which errand deserves the first test and who should be responsible for the result.",
+  "evidence_key": {
+    "observed": "A person or automated reviewer saw a particular screen in one preview. This provides no access to underlying records.",
+    "simulated": "The team exercised a local prototype with fictional data. A result describes the tested sequence only.",
+    "illustrative": "Example amounts or times show how to compare alternatives. No measured business outcome is implied.",
+    "proposed": "A design judgement for the founder to accept, change or reject.",
+    "unknown": "No sufficient evidence in this study."
+  },
+  "reading_map": {
+    "case": "Refuel Run study.pdf",
+    "walkthrough": "Refuel Run walkthrough.mp4",
+    "studio_guide": "Inside StratOS.pdf",
+    "studio_data": "StratOS.json",
+    "time_units": "Elapsed seconds in the film, rounded. The study page numbers count the cover as page 1.",
+    "video_method": "Scripted recordings from the local customer prototype with held frames, explanatory captions and a musical score. The repeat visit and two receipts are separate screen captures of exercised states.",
+    "evidence_limits": "A film illustrates the interaction. Browser test results are reported separately. The package contains no executable product, transaction records or raw research."
+  },
+  "scope": {
+    "place": "Ada George, Port Harcourt",
+    "scenario": "Fictional households, shops, courier, stock, pricing, times and funds.",
+    "currency": "NGN",
+    "money_units": "naira",
+    "gas_units": "kg",
+    "demo_increment_kg": 0.1,
+    "customer_and_station_share_live_state": false
+  },
+  "original_preview": {
+    "status": "observed",
+    "page": 2,
+    "source": "Founder’s original preview, viewed 23 December 2026. Unverified revision.",
+    "strengths": [
+      "Partial fills independent of cylinder capacity",
+      "Choice of station",
+      "Availability check before courier matching",
+      "Tag and custody tracking across handovers"
+    ],
+    "gas_budget": {
+      "entered": 3000,
+      "rate_per_kg": 1150,
+      "capacity_kg": 12.5,
+      "request_kg": 2.6,
+      "gas": 2990,
+      "trip": 1450,
+      "reserve": 300,
+      "held": 4740,
+      "above_entry": 1740
+    },
+    "success": "A successful handover agreed with the completed receipt in the observed run.",
+    "refusal": "In a different run the station refused before pickup. The displayed balance returned. History said Delivered. No bank or physical delivery was verified.",
+    "interpretation": "A gas amount can be mistaken for a whole-order maximum. A receipt should distinguish requested, filled and received quantities.",
+    "limitation": "The independent design uses different illustrative rates. Its totals cannot establish savings compared with the original preview."
+  },
+  "design_choices": [
+    {
+      "status": "proposed",
+      "pages": [
+        1,
+        3,
+        5
+      ],
+      "human_direction": "A transfer can leave the recipient to arrange the errand.",
+      "response": "Offer a refill for yourself, a specific refill for someone else or a flexible amount. A household is optional."
+    },
+    {
+      "status": "proposed",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "human_direction": "Keep the unused trip amount with the recipient under a flexible gift.",
+      "response": "Show how much goes to gas, the trip and the recipient. Offer more gas or a later refill without automatically spending the difference."
+    },
+    {
+      "status": "proposed",
+      "pages": [
+        5,
+        7
+      ],
+      "human_direction": "The recipient may act within the gift without having to call the sender.",
+      "response": "Sender approval is optional. A change to the agreed terms of a specific refill requires review. All invitations and messages are simulated."
+    },
+    {
+      "status": "proposed",
+      "pages": [
+        9,
+        10
+      ],
+      "human_direction": "Avoid asking an attendant to confirm every order manually.",
+      "response": "Let known stock, existing promises, a protected amount and a manual pause determine whether a simulated booking can proceed."
+    }
+  ],
+  "customer": {
+    "self": {
+      "status": "simulated",
+      "pages": [
+        1,
+        3
+      ],
+      "film_s": [
+        0,
+        32.58
+      ],
+      "station": "Garden Gas",
+      "cylinder_capacity_kg": 12.5,
+      "rate_per_kg": 1500,
+      "requested_kg": 3,
+      "gas": 4500,
+      "round_trip": 1000,
+      "total": 5500,
+      "steps": [
+        "Set 3 kg on the dial. Choose Refill for me.",
+        "Review station, cylinder size, time and price. Confirm a reservation before payment.",
+        "Confirm the simulated payment once. The pending state waits for an outcome.",
+        "Check the courier and the tag at collection. The station records the refill and seal.",
+        "Confirm the return at home. Only then does the receipt show gas delivered."
+      ],
+      "custody": [
+        {
+          "point": "sealed at station",
+          "recorded_fill_kg": 3,
+          "delivered_kg": 0
+        },
+        {
+          "point": "on return journey",
+          "recorded_fill_kg": 3,
+          "delivered_kg": 0
+        },
+        {
+          "point": "receipt confirmed at home",
+          "recorded_fill_kg": 3,
+          "delivered_kg": 3
+        }
+      ],
+      "matched_alternative": {
+        "status": "illustrative",
+        "page": 14,
+        "method": "Call a trusted station directly if it offers the same pickup and return.",
+        "gas": 4500,
+        "round_trip": 1000,
+        "total": 5500,
+        "app_minus_direct": 0,
+        "unmeasured": [
+          "Calls",
+          "Who handles coordination",
+          "Who resolves a failed return",
+          "Real supply and trip price"
+        ]
+      }
+    },
+    "total_limit": {
+      "status": "simulated",
+      "page": 4,
+      "maximum": 3000,
+      "rate_per_kg": 1500,
+      "delivery": {
+        "kg": 1.3,
+        "gas": 1950,
+        "trip": 1000,
+        "total": 2950,
+        "unused": 50
+      },
+      "collection": {
+        "kg": 2,
+        "gas": 3000,
+        "trip": 0,
+        "total": 3000,
+        "unused": 0
+      },
+      "collection_extra_kg": 0.7,
+      "caveat": "Unused spending permission is not a wallet balance. A collector still supplies time and travel."
+    },
+    "family": {
+      "status": "simulated",
+      "pages": [
+        5,
+        6,
+        7
+      ],
+      "film_s": [
+        32.58,
+        76.79
+      ],
+      "amount": 5500,
+      "rate_per_kg": 1500,
+      "approval_mode": "Recipient can decide within this example.",
+      "recipient_access": "A guest invitation is shown in the sender’s local simulation. No real SMS or separate device was used.",
+      "choices": [
+        {
+          "service": "pickup and return",
+          "kg": 3,
+          "gas": 4500,
+          "trip": 1000,
+          "total": 5500,
+          "left": 0
+        },
+        {
+          "service": "collect",
+          "kg": 3,
+          "gas": 4500,
+          "trip": 0,
+          "total": 4500,
+          "left": 1000
+        },
+        {
+          "service": "collect",
+          "kg": 3.6,
+          "gas": 5400,
+          "trip": 0,
+          "total": 5400,
+          "left": 100
+        }
+      ],
+      "selected_path": [
+        {
+          "point": "first receipt",
+          "starting": 5500,
+          "kg": 3,
+          "spent": 4500,
+          "left": 1000,
+          "film_s": 61.63
+        },
+        {
+          "point": "reopened after reload, then a separate order",
+          "starting": 1000,
+          "kg": 0.6,
+          "spent": 900,
+          "left": 100,
+          "film_s": 69.04
+        }
+      ],
+      "residual": {
+        "next_increment": 150,
+        "available": 100,
+        "short": 50,
+        "behaviour": "No new offer below the minimum. Treatment of real unspent funds is undecided."
+      },
+      "caution": "The large single collection and the two smaller collections are alternatives. Never add them together."
+    },
+    "changes_after_comparison": {
+      "status": "simulated",
+      "pages": [
+        4,
+        5,
+        7,
+        13
+      ],
+      "scope": "Two independent customer studies were compared. The founder’s earlier preview is a separate piece of evidence.",
+      "visible_changes": [
+        "Station-specific estimate on entry",
+        "Both gift options explain who chooses",
+        "Gas, delivery and remaining funds appear together",
+        "A trip preview can be reversed or cancelled without a reservation",
+        "Counter preparation and round-trip timing use distinct labels",
+        "A returning recipient sees an affordable offer on the balance screen",
+        "The initial theme follows the device, and a manual choice persists"
+      ],
+      "separate_budget": 5500,
+      "other_station": {
+        "station": "Orchard Gas",
+        "rate_per_kg": 1540,
+        "requested_kg": 3.6,
+        "collection_cost": 5544,
+        "short": 44,
+        "alternative_kg": 3.5,
+        "alternative_cost": 5390,
+        "left": 110
+      },
+      "delivery_reversal": {
+        "station": "Garden Gas",
+        "requested_kg": 3.6,
+        "gas": 5400,
+        "trip": 1000,
+        "total": 6400,
+        "short": 900,
+        "explicit_option_kg": 3,
+        "option_total": 5500
+      },
+      "decision_rule": "A changed station or delivery fee can make an existing weight unaffordable. The customer chooses whether to reduce the weight. Returning to the earlier service preserves the request.",
+      "unverified": "No recipient comprehension or task-time study."
+    },
+    "refusal": {
+      "status": "simulated",
+      "pages": [
+        8
+      ],
+      "studio_page": 10,
+      "stage": "After pickup, in a new delivery example. This is a different stage from the original preview refusal.",
+      "amount": 5500,
+      "delivered_kg": 0,
+      "sequences": [
+        {
+          "first": "refund received",
+          "still_open": "return of the empty cylinder",
+          "second": "empty cylinder confirmed home"
+        },
+        {
+          "first": "empty cylinder confirmed home",
+          "still_open": "refund",
+          "second": "refund received"
+        }
+      ],
+      "result": "Both event orders kept support open after the first event and closed it only after the second. The example restored ₦5,500 in gas funds and showed zero gas delivered.",
+      "unknowns": [
+        "Who pays for a failed trip",
+        "Actual time to refund",
+        "Operational responsibility and liability"
+      ]
+    }
+  },
+  "station": {
+    "status": "simulated",
+    "pages": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "separate_scenarios": true,
+    "description": "The dashboard models a recorded stock count, separate reservations and a protected amount. Its internal customer view uses the same simulated ledger as its counter. The separate customer study sends it no data.",
+    "inventory": {
+      "protected_kg": 10,
+      "events": [
+        {
+          "event": "opening",
+          "on_site_kg": 100,
+          "promised_kg": 20,
+          "available_kg": 70
+        },
+        {
+          "event": "5 kg walk-in, ₦7,500 at ₦1,500 per kg",
+          "on_site_kg": 95,
+          "promised_kg": 20,
+          "available_kg": 65
+        },
+        {
+          "event": "12.5 kg reservation",
+          "on_site_kg": 95,
+          "promised_kg": 32.5,
+          "available_kg": 52.5
+        },
+        {
+          "event": "fill the reserved order",
+          "on_site_kg": 82.5,
+          "promised_kg": 20,
+          "available_kg": 52.5
+        }
+      ],
+      "meaning": "Filling reduces both on-site stock and the corresponding promise. Releasing the reservation instead would restore 65 kg of availability.",
+      "controls": "A manual pause survives a stock addition. Uncertain stock stops new automatic reservations. No tank sensor, live staff or multi-user ledger was connected."
+    },
+    "counter_only_day": {
+      "gross_gas_sales": 136500,
+      "app_orders": 0,
+      "transfer_expected": 18750,
+      "transfer_matched": 15750,
+      "unmatched": 3000,
+      "meaning": "An unmatched transfer needs checking. The reason is unknown.",
+      "checks": "Reference and amount must match the simulated receipt. Matching leaves the earlier observation in place. A recount is needed to close."
+    },
+    "work_comparison": {
+      "status": "illustrative",
+      "pages": [
+        12
+      ],
+      "studio_page": 7,
+      "shifts": 30,
+      "sales_per_shift": 100,
+      "current_close_min": 30,
+      "proposed_close_min": 10,
+      "extra_checks_month_min": 120,
+      "duplicate_seconds_per_sale": 10,
+      "duplicate_month_min": 500,
+      "current_total_min": 900,
+      "proposed_once_total_min": 420,
+      "proposed_twice_total_min": 920,
+      "once_minus_current_min": -480,
+      "twice_minus_current_min": 20,
+      "break_even_seconds_per_sale": 9.6,
+      "limits": "Common work cancels out. Setup is excluded. Time, savings and willingness to pay were not measured. A shorter close might produce no cash savings. A fee, provider margin, subsidy and payout schedule are all unknown."
+    }
+  },
+  "verification": {
+    "status": "reported checks in offline, disposable desktop browser contexts",
+    "pages": [
+      6,
+      7,
+      8,
+      13
+    ],
+    "customer": {
+      "checks": [
+        "Price and service combinations",
+        "Counter, home and guest paths",
+        "Amount and approval rules",
+        "Cancellation and unclaimed gift withdrawal",
+        "Reversed and cancelled gestures",
+        "Refill after browser reload",
+        "Refusal with both recovery orders",
+        "Home return confirmation"
+      ],
+      "quote_combinations": 95604,
+      "comparison_browsers": [
+        "Chrome",
+        "Edge"
+      ],
+      "comparison_widths_css_px": [
+        320,
+        390
+      ],
+      "layout_text_percent": [
+        100,
+        150,
+        200
+      ]
+    },
+    "station": {
+      "model_checks": 66,
+      "browser_checks_in_each_run": 44,
+      "browser_runs": [
+        {
+          "browser": "Chrome",
+          "css_px": 390
+        },
+        {
+          "browser": "Edge",
+          "css_px": 1366
+        }
+      ],
+      "layout_screens": 5,
+      "layout_widths": 15,
+      "layout_samples": 75
+    },
+    "limitation": "The same scenario can be repeated in two browsers. These are checks of a simulation, not people, transactions or independent field replications.",
+    "unknowns": [
+      "Performance on a physical phone",
+      "Screen reader experience",
+      "First use by older or new recipients",
+      "Real price, stock and availability",
+      "Bank, SMS and dispatch integration",
+      "Actual transport, safety and handover operations",
+      "Adoption, revenue and repeat use"
+    ]
+  },
+  "open_decisions": {
+    "page": 14,
+    "founder": [
+      "Which errand should be easier first?",
+      "Should the default gift specify a refill or let the recipient decide?",
+      "What should happen to an unused amount when the recipient collects?"
+    ],
+    "proposed_first_comparison": "Compare the same 3 kg errand by direct call and in a simulated app. Record who has to arrange the trip, number of calls, whether the cylinder returns and who resolves a refusal. The case for switching weakens if the existing service performs as well.",
+    "station": "Compare the current counter process and the proposed one with identical walk-ins and one unmatched transfer. Count duplicate entry and unresolved issues before considering a fee.",
+    "specialist_questions": [
+      "Who may hold allocated funds and handle refunds?",
+      "What recipient privacy and authority checks are needed?",
+      "Which transport and handling arrangements are appropriate?"
+    ],
+    "boundary": "Decision support only. No commercial terms, trial, live service, external sending or publication have been approved."
+  },
+  "walkthrough_index": [
+    {
+      "start": 0,
+      "end": 6.71,
+      "subject": "Ada sets 3 kg and chooses pickup from home."
+    },
+    {
+      "start": 6.71,
+      "end": 15.04,
+      "subject": "She reviews ₦5,500, reserves stock and confirms one simulated payment."
+    },
+    {
+      "start": 15.04,
+      "end": 23.13,
+      "subject": "Emeka and cylinder RR–042 are checked at pickup. The station receives the cylinder."
+    },
+    {
+      "start": 23.13,
+      "end": 32.58,
+      "subject": "The station records the fill. Delivery stays at 0 kg until Ada confirms the return."
+    },
+    {
+      "start": 32.58,
+      "end": 43.79,
+      "subject": "Ada chooses a separate ₦5,500 gas budget for Mum."
+    },
+    {
+      "start": 43.79,
+      "end": 52.17,
+      "subject": "Mum accepts in a guest preview. A delivery would use the whole amount."
+    },
+    {
+      "start": 52.17,
+      "end": 61.63,
+      "subject": "Collection frees the fare. Mum compares 3 kg with 3.6 kg and keeps the difference."
+    },
+    {
+      "start": 61.63,
+      "end": 72.63,
+      "subject": "The first receipt leaves ₦1,000. After reopening, 0.6 kg costs ₦900. The second receipt leaves ₦100."
+    },
+    {
+      "start": 72.63,
+      "end": 76.79,
+      "subject": "The proposal lets Mum decide. Sender approval is an alternative."
+    }
+  ]
+}

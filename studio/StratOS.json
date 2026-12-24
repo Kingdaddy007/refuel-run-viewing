@@ -1,0 +1,484 @@
+{
+  "title": "Inside StratOS",
+  "edition": "2026-12-23",
+  "language": "en",
+  "format_version": "1.0",
+  "purpose": "An independent reading of the studio, its capabilities and the strength of the evidence. All examples are contained here. Page numbers refer to the matching visual edition.",
+  "summary": "StratOS organises AI-assisted research, design, delivery, engineering, creative production and review. A human sets priorities and decides whether to act. The available tools depend on the host.",
+  "evidence_terms": {
+    "inventory": "A local count of available resources. Presence cannot establish use, quality or staffing.",
+    "illustrative": "A fictional example, with assumptions and expected results where relevant. No customer outcome has been observed.",
+    "checked_simulation": "Observed behaviour of local models using fictional data. Excludes live or independent validation."
+  },
+  "human_direction": {
+    "pages": [
+      2,
+      3
+    ],
+    "voice": "A spoken concern can become a design rule when a host supplies it to the assistant. The human can correct the brief and judge the outcome. Built-in voice recognition and voice ordering are not claimed.",
+    "authority": "A question, an approved change and a release are separate decisions."
+  },
+  "inventory": {
+    "status": "inventory",
+    "pages": [
+      3,
+      4,
+      5
+    ],
+    "scope": "One local installation, as of the edition date. Counts describe work resources.",
+    "listed_entries": 22,
+    "work_guides": 21,
+    "excluded_nonwork_entries": 1,
+    "reference_files_with_notices": 60,
+    "reference_material_files": 58,
+    "attribution_files": 2,
+    "specialist_role_definitions": 5,
+    "counting_notes": "Each guide is counted once. References are files inside work packages. Individual library items, the coordinating role, unrelated tools and project outputs do not add to the guide total."
+  },
+  "layers": [
+    {
+      "name": "Studio direction",
+      "artifact": "AGENTS.md",
+      "format": "Markdown",
+      "contribution": "Sets the coordinating responsibility, how work is scoped and where decisions need human approval."
+    },
+    {
+      "name": "Work guides",
+      "artifact": "SKILL.md",
+      "format": "Markdown",
+      "contribution": "Describe disciplines and the outputs each can support."
+    },
+    {
+      "name": "Reference library",
+      "artifact": "Supporting documents",
+      "format": "Markdown",
+      "contribution": "Adds focused examples, indexes, comparison material and recovery guidance. Two files carry attribution."
+    },
+    {
+      "name": "Specialist roles",
+      "artifact": "Role definitions",
+      "format": "TOML",
+      "contribution": "Describe distinct responsibilities that can be assigned when appropriate."
+    },
+    {
+      "name": "Project evidence",
+      "artifact": "Project-specific artifacts",
+      "format": "Mixed",
+      "contribution": "Briefs, prototypes, decision records, diagrams, media and tests support different claims."
+    },
+    {
+      "name": "Execution environment",
+      "artifact": "Host and permitted tools",
+      "format": "Runtime",
+      "contribution": "The host provides the model, file access and available tools. An integration, installation or production change needs separate evidence and authority."
+    }
+  ],
+  "capability_groups": [
+    {
+      "discipline": "Research and strategy",
+      "examples": [
+        {
+          "capability": "Deep research",
+          "scope": "Compare sources, dates and unanswered questions.",
+          "possible_output": "An evidence table comparing suppliers on equivalent terms.",
+          "case_id": "retail"
+        },
+        {
+          "capability": "Deep thinking",
+          "scope": "Challenge the premise behind a decision.",
+          "possible_output": "A calculation showing when a projected saving disappears.",
+          "case_id": "close"
+        },
+        {
+          "capability": "Reference intelligence",
+          "scope": "Separate what a reference shows from what a viewer infers.",
+          "possible_output": "An interaction study with an original design response.",
+          "case_id": "gallery"
+        },
+        {
+          "capability": "Research visuals",
+          "scope": "Make a comparison legible without hiding uncertainty.",
+          "possible_output": "A diagram separating recorded, cancelled and refunded orders.",
+          "case_id": "retail"
+        },
+        {
+          "capability": "Venture review",
+          "scope": "Assess a venture alongside its execution and alternatives.",
+          "possible_output": "A decision brief with reasons to proceed or stop.",
+          "case_id": "close"
+        }
+      ]
+    },
+    {
+      "discipline": "Project delivery",
+      "examples": [
+        {
+          "capability": "Project inception",
+          "scope": "Identify the user, payer and current workaround.",
+          "possible_output": "A problem brief with one assumption to test.",
+          "case_id": "booking"
+        },
+        {
+          "capability": "Project continuity",
+          "scope": "Keep a decision and the evidence behind it available as work changes.",
+          "possible_output": "A handover identifying the current design and unresolved questions.",
+          "case_id": "booking"
+        },
+        {
+          "capability": "Ticket planning",
+          "scope": "Divide a change into verifiable units.",
+          "possible_output": "An acceptance condition for a lost appointment slot.",
+          "case_id": "booking"
+        },
+        {
+          "capability": "Implementation from a specification",
+          "scope": "Carry an approved brief through to a checked change.",
+          "possible_output": "A scoped revision and the tests run against it.",
+          "case_id": "renewal"
+        }
+      ]
+    },
+    {
+      "discipline": "Design and production",
+      "examples": [
+        {
+          "capability": "Interface and experience design",
+          "scope": "Plan a journey, including accessible alternatives and recovery.",
+          "possible_output": "A spatial prototype and a keyboard-accessible list.",
+          "case_id": "gallery"
+        },
+        {
+          "capability": "Cinematic motion",
+          "scope": "Design movement that responds to interruption and preference.",
+          "possible_output": "A reversible transition with a reduced-motion version.",
+          "case_id": "gallery"
+        },
+        {
+          "capability": "AI-assisted film production",
+          "scope": "Plan shots, direct takes and review the resulting edit.",
+          "possible_output": "A product storyboard that distinguishes footage from functional evidence.",
+          "case_id": "gallery"
+        }
+      ]
+    },
+    {
+      "discipline": "Software and assurance",
+      "examples": [
+        {
+          "capability": "Architecture",
+          "scope": "Decide which component owns a record and who can change it.",
+          "possible_output": "A booking contract that permits only one confirmed reservation.",
+          "case_id": "booking"
+        },
+        {
+          "capability": "Engineering",
+          "scope": "Diagnose, implement and test an authorised software change.",
+          "possible_output": "A repeatable test for duplicate renewal attempts.",
+          "case_id": "renewal"
+        },
+        {
+          "capability": "Database migration",
+          "scope": "Plan conversion, reconciliation and recovery.",
+          "possible_output": "A rehearsal comparing records before and after restoration.",
+          "case_id": "renewal"
+        },
+        {
+          "capability": "Review and audit",
+          "scope": "Check evidence against claims and look for counterexamples.",
+          "possible_output": "A report distinguishing an observed result from an inference.",
+          "case_id": "refill"
+        },
+        {
+          "capability": "Release readiness",
+          "scope": "Assess the proposed build, rollout scope and recovery options.",
+          "possible_output": "A stop condition and recovery check for a billing change.",
+          "case_id": "renewal"
+        }
+      ]
+    },
+    {
+      "discipline": "Communication and growth",
+      "examples": [
+        {
+          "capability": "Customer growth",
+          "scope": "Explore acquisition, adoption and repeat use.",
+          "possible_output": "A comparison of repeat behaviour against the current alternative.",
+          "case_id": "retail"
+        },
+        {
+          "capability": "Campaign creative",
+          "scope": "Connect an offer to the proof a customer needs.",
+          "possible_output": "A campaign concept and sales handoff with the same promise.",
+          "case_id": "gallery"
+        },
+        {
+          "capability": "Copywriting",
+          "scope": "Write in a suitable voice within the evidence.",
+          "possible_output": "A booking message that explains what changed and how to recover.",
+          "case_id": "booking"
+        },
+        {
+          "capability": "Growth measurement",
+          "scope": "Reconcile attributed demand with fulfilled outcomes and costs.",
+          "possible_output": "A cost comparison with cancellations and refunds removed.",
+          "case_id": "retail"
+        }
+      ]
+    }
+  ],
+  "specialist_roles": [
+    {
+      "role": "Product strategy lead",
+      "illustrative_question": "Which failure costs the customer the most?",
+      "possible_contribution": "Compare losing one time slot with having to start the whole form again."
+    },
+    {
+      "role": "Design director",
+      "illustrative_question": "What can the visitor recover?",
+      "possible_contribution": "Keep permitted details in the current session and show alternative times."
+    },
+    {
+      "role": "Systems architect",
+      "illustrative_question": "Who has the final say on availability?",
+      "possible_contribution": "One booking record decides which request gets the slot."
+    },
+    {
+      "role": "Staff engineer",
+      "illustrative_question": "Can the competing requests be replayed?",
+      "possible_contribution": "Prepare a test that sends both requests for the same remaining time."
+    },
+    {
+      "role": "Assurance and quality lead",
+      "illustrative_question": "Could the second visitor still be misled?",
+      "possible_contribution": "Check both screens, the booking record and a retry after interruption."
+    }
+  ],
+  "use_and_attribution": "The inventory and prototype evidence were reviewed. Earlier project records establish activities and outputs, without a per-task history of guide or specialist use. Five definitions do not establish five participating reviewers.",
+  "cases": [
+    {
+      "id": "booking",
+      "pages": [
+        2,
+        5
+      ],
+      "status": "illustrative",
+      "domain": "Appointment booking",
+      "question": "When a slot disappears, what should the visitor have to repeat?",
+      "human_decision": "Offer a new time and preserve permitted details in the current session. Never show success without confirmation.",
+      "competing_explanation": "The visitor might be leaving because no times suit them. Preserving details would not solve that problem.",
+      "proposed_artifact": "A recovery screen and a two-visitor test for the last available time.",
+      "test_inputs": {
+        "open_slots": 1,
+        "simultaneous_visitors": 2
+      },
+      "expected": {
+        "confirmed_bookings": 1,
+        "other_visitor": "See a new choice without re-entry of permitted details.",
+        "repeat_submission": "No second booking."
+      },
+      "would_fail_if": "Both visitors see confirmation, the retry creates another record or the second visitor must restart.",
+      "evidence_limit": "Neither the assumed cause of abandonment nor the effectiveness of this design was tested."
+    },
+    {
+      "id": "retail",
+      "pages": [
+        6
+      ],
+      "status": "illustrative",
+      "domain": "Retail campaign",
+      "question": "Is there evidence to increase campaign spend?",
+      "inputs": {
+        "currency": "NGN",
+        "spend": 90000,
+        "recorded_orders": 120,
+        "cancelled": 20,
+        "other_refunded": 10,
+        "assumption": "The two exclusions do not overlap. The same spend is used for both denominators."
+      },
+      "calculation": {
+        "remaining_orders": 90,
+        "cost_per_recorded_order": 750,
+        "cost_per_remaining_order": 1000,
+        "increase_per_order": 250,
+        "relative_increase_percent_rounded": 33.3
+      },
+      "interpretation": "Fewer orders remain to absorb the same spend. The 90 still require fulfilment checks.",
+      "proposed_artifact": "A reconciliation of paid and fulfilled orders against campaign spend and a comparable baseline.",
+      "would_change_with": "Verified delivery, repeat orders, contribution after variable costs and additional sales against a credible baseline could support more spend.",
+      "evidence_limit": "A remaining order is not necessarily fulfilled, profitable or caused by the campaign."
+    },
+    {
+      "id": "close",
+      "pages": [
+        7
+      ],
+      "status": "illustrative",
+      "domain": "Retail operations",
+      "question": "Does software save the owner time if attendants must enter sales twice?",
+      "inputs": {
+        "shifts": 30,
+        "sales_per_shift": 100,
+        "existing_close_minutes": 30,
+        "proposed_close_minutes": 10,
+        "extra_exception_minutes_total": 120,
+        "extra_entry_seconds_per_sale": 10,
+        "first_month_setup_minutes": 180
+      },
+      "calculation": {
+        "existing_minutes": 900,
+        "proposed_minutes_before_extra_entry": 420,
+        "extra_entry_minutes": 500,
+        "proposed_ongoing_minutes": 920,
+        "ongoing_minutes_more": 20,
+        "proposed_first_month_minutes": 1100,
+        "first_month_minutes_more": 200,
+        "break_even_extra_seconds_per_sale_ongoing": 9.6
+      },
+      "interpretation": "Keeping the current point of sale is reasonable under these assumptions. A single-entry connection could change the outcome.",
+      "proposed_artifact": "A side-by-side timing sheet for the same sales and exceptions, with counts of missed entries and unresolved differences.",
+      "would_change_with": "At less than 9.6 extra seconds per sale the ongoing time comparison favours the proposal, assuming equal accuracy and the same exception burden.",
+      "evidence_limit": "These are assumed times. Labour minutes do not establish cash savings, a software price or paid renewal."
+    },
+    {
+      "id": "gallery",
+      "pages": [
+        8
+      ],
+      "status": "illustrative",
+      "domain": "Digital exhibition",
+      "question": "Can visitors inspect a work and return to the same place?",
+      "human_decision": "Keep the same work selected across the spatial view, detail and reduced-motion list.",
+      "storyboard": [
+        "Show a gallery wall with a circular artwork.",
+        "Inspect the circle at close range.",
+        "Return to the same work and restore focus in the list."
+      ],
+      "proposed_artifact": "An interactive gallery, a list alternative and a short demonstration film.",
+      "proposed_copy": "Look closer. Come back to the same work.",
+      "would_fail_if": "Back navigation loses the chosen work, focus disappears or motion is compulsory.",
+      "evidence_limit": "The diagram illustrates a concept. Keyboard, interruption and motion behaviour require a working build."
+    },
+    {
+      "id": "renewal",
+      "pages": [
+        9
+      ],
+      "status": "illustrative",
+      "domain": "Subscription billing",
+      "question": "What happens when a renewal is retried during a records migration?",
+      "inputs": {
+        "renewals": 1,
+        "attempts_for_same_renewal": 2,
+        "environment": "Fictional test copy"
+      },
+      "expected": {
+        "invoices": 1,
+        "payment_obligations": 1,
+        "additional_invoice_on_retry": 0,
+        "after_restore": "Original renewal date and pre-test totals match the baseline."
+      },
+      "proposed_artifact": "A replay record, a before-and-after comparison and a restoration rehearsal.",
+      "would_fail_if": "A retry creates another obligation, source and destination totals diverge or a restored date changes.",
+      "evidence_limit": "No migration or restoration ran. A restored local record alone cannot establish reversal of an external charge."
+    },
+    {
+      "id": "refill",
+      "pages": [
+        10
+      ],
+      "status": "checked_simulation",
+      "domain": "Refuel Run",
+      "question": "After refusal following pickup, does a refund close the case before the cylinder is home?",
+      "starting_point": "The existing concept already included partial refills, station choice and cylinder handovers.",
+      "human_decision": "Take responsibility through return of the cylinder and keep the money outcome separate from physical custody.",
+      "observations": [
+        "A previous demonstration displayed a refused order as both refunded and delivered. That was a display observation before pickup.",
+        "The later study deliberately explored a different case after pickup. Customer and station models run separately."
+      ],
+      "recovery_traces": [
+        {
+          "first": "Refund confirmed",
+          "outstanding": "Empty cylinder return",
+          "case_after_first": "Open",
+          "second": "Empty cylinder returned",
+          "case_after_both": "Resolved without delivery",
+          "delivered_kg": 0
+        },
+        {
+          "first": "Empty cylinder returned",
+          "outstanding": "Refund confirmation",
+          "case_after_first": "Open",
+          "second": "Refund confirmed",
+          "case_after_both": "Resolved without delivery",
+          "delivered_kg": 0
+        }
+      ],
+      "checks": {
+        "basis": "Local deterministic model reruns and saved browser records. No live transaction or user study.",
+        "customer_cap_inputs": 95604,
+        "accepted_inputs": 76000,
+        "rejected_inputs": 19604,
+        "station_model_checks_passed": 66,
+        "saved_station_browser_scenarios_per_width": 44,
+        "saved_widths_css_pixels": [
+          390,
+          1366
+        ],
+        "distinct_saved_scenarios": 44,
+        "observed_result": "Both recovery orders kept the remaining obligation open. Repeating a completed recovery action was rejected."
+      },
+      "would_fail_if": "One event closes the case, a repeat creates another refund or a failed refill counts as delivered.",
+      "alternative": "A trusted station using a call and an existing point of sale may be equally effective.",
+      "evidence_limit": "Separate simulations, with no shared backend, payment processing, live stock, identity verification or physical return. Checks were self-reviewed. No market outcome or technical superiority follows."
+    }
+  ],
+  "evidence_formats": {
+    "pages": [
+      11
+    ],
+    "this_edition": [
+      {
+        "format": "PDF",
+        "purpose": "Visual reasoning with labelled comparisons and a diagram of two recovery sequences."
+      },
+      {
+        "format": "JSON",
+        "purpose": "Independently readable inputs, assumptions, outcomes and counterexamples."
+      }
+    ],
+    "other_possible_outputs": [
+      {
+        "format": "HTML",
+        "purpose": "An interactive prototype for trying a choice."
+      },
+      {
+        "format": "SVG",
+        "purpose": "Vector artwork for design review."
+      },
+      {
+        "format": "MP4",
+        "purpose": "A filmed sequence or motion study. It cannot establish usability on its own."
+      }
+    ],
+    "preparation": "Review and audit supported local evidence checks. Research visuals guided the diagrams. No new market research was performed."
+  },
+  "evaluation": {
+    "pages": [
+      12
+    ],
+    "comparison": "A capable team or existing system could produce equivalent work. No controlled comparison of time, cost or quality was made.",
+    "open_questions": [
+      "Which decision would the proposed work change?",
+      "Can an existing process deliver the same outcome with less effort?",
+      "Which observation would reverse the recommendation?"
+    ],
+    "unmeasured": [
+      "Live demand",
+      "Adoption",
+      "Savings",
+      "Profitability",
+      "Production readiness"
+    ],
+    "decision_owner": "The reader can reach an independent view of relevance and value."
+  }
+}
