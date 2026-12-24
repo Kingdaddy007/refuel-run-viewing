@@ -1,53 +1,68 @@
-# What Beloved means by StratOS
+# Inside StratOS
 
-Imagine telling someone “Mum got her money back, but where is her cylinder?” A useful answer has to reach the person designing the screen, the person working out the rules and whoever checks the result. Otherwise it is easy for a green refund tick to make everyone think the job is finished.
+Imagine you run a clinic. You tell an AI, “Patients hate typing everything again when a slot disappears. Can you fix that?”
 
-StratOS is the way Beloved organises that work with AI. A skill is a reusable set of instructions for doing a particular job carefully, like the checklist a shift supervisor uses before closing the till. A reference gives it examples or standards to check against. A specialist role asks the AI to look from a particular point of view. The same person can direct several of these checks and still has to decide what matters.
+It might make a beautiful booking form. Tomorrow you ask another chat to improve the mobile version. Will it remember what must happen when two patients choose the last appointment together? Will it know which details can safely be kept, who makes that decision and what to test before anyone uses it?
 
-Here is how the question changes as it moves through the work.
+**StratOS is how Beloved organises this work across conversations.** It brings together standing instructions, project decisions, specialist roles, reusable skills and examples. A person still decides which problem deserves attention and whether the result is good enough to use.
 
-| Who is looking | What they need to know |
-| --- | --- |
-| The person planning the service | Who is responsible while the empty cylinder is away? |
-| The designer | What should Mum see after the refund arrives? |
-| The builder | Which two confirmations allow the case to close? |
-| The reviewer | What if they arrive in reverse order or someone presses twice? |
+## What should the next conversation remember?
 
-A simple picture for the conversation
+A project can keep standing instructions in a file such as AGENTS.md. [Antigravity supports AGENTS.md and GEMINI.md as workspace rules](https://antigravity.google/docs/learn/prompting/). These files give compatible assistants recurring context. Pasting a GitHub link into an ordinary chat does not guarantee that the assistant loads those rules.
 
-    Refund received       → Still waiting for the cylinder
-    Cylinder back home    → Still waiting for the refund
-    Both confirmed        → Case closed, no gas delivered
+Here is a fictional example of what a clinic might put in its own file.
 
-In the reported local simulation both sequences kept the outstanding obligation open. A repeated completed action was rejected. That is useful evidence for the rule. It says nothing about whether a real driver returned a cylinder. A person still has to decide who handles that responsibility.
+> Before changing booking, read the rule for competing requests. Use fictional patients in tests. Show what both people see. Stop before sending real appointment messages.
 
-The same method can travel beyond gas. Imagine two people choosing the last appointment at the same time. One should get the slot. The other should be offered a new time without typing everything again. A review would try a retry after a lost connection. This example is illustrative. It is not a claim about a client.
+A separate decision note would explain why the clinic adopted that rule, who approved it and what could change it. Without a reliable record, a new assistant may focus on the screen in front of it or ask the owner to repeat the brief. Stale instructions can carry a bad decision forward too. A person needs to update them, and the booking system itself must prevent double bookings.
 
-The practical benefit to look for is whether an important concern survives the journey from a conversation into a tested rule. A large collection of guides alone cannot prove quality, speed or savings. The [studio record](studio/StratOS.json) distinguishes the inventory, illustrations and checked simulations. The studio remains separate from the proposed company. No team, licence or access to private tools is promised.
+## Thinking past the first consequence
 
-## What sits behind that example?
+Suppose the clinic proposes holding every selected slot for ten minutes.
 
-Think of a voice note that says “Why should the attendant keep pressing Accept when there is gas?” This is a paraphrase of the design discussion. An assistant can type up that thought. The harder work is deciding **when it would be wrong to accept automatically**.
+**First effect.** A patient filling in the form has time to finish.
 
-| Part of the work | A sample question in everyday language | What the next person could use |
+**Second effect.** Other people may see a full calendar while unfinished bookings occupy appointments. Staff start getting calls about slots that open up again ten minutes later.
+
+**What might change the decision?** Compare a shorter hold with offering the next available slot while keeping permitted entries. Count completed appointments, calls, abandoned holds and duplicate bookings. If a shorter hold disadvantages people who need more time, reconsider. A stopwatch alone cannot pick the winner.
+
+This illustrates the Deep Think skill. It asks what else changes, who absorbs the work, what the strongest alternative is and which observation would reverse the recommendation.
+
+## Five different jobs inside one decision
+
+| Specialist role | Question for the clinic | Useful output |
 |---|---|---|
-| Research and judgement | What does a station already do over the phone? | A fair comparison using the same trip and fee |
-| Project planning | What should happen if a sale goes unrecorded? | A condition the team can check before it ships |
-| Design and motion | How can the attendant see a pause without missing the next customer? | A visible pause that stays in place after restocking |
-| Engineering and review | Can a promised refill be subtracted twice? | A check of the stock before and after fulfilment |
-| Communication and growth | How many paid orders actually arrived? | A count that excludes cancellations and checks delivery |
+| Product strategy lead | Are we losing patients because slots vanish or because the form is long? | A comparison to test |
+| Design director | What does the second patient see? | A recovery screen with a new time |
+| Systems architect | Which record settles the last slot? | One authoritative booking rule |
+| Staff engineer | What if a slow connection sends the request twice? | A retry that creates one booking |
+| Assurance and quality lead | Can we reproduce a conflict and verify both results? | A test of both patients’ screens and the record |
 
-These are examples of how disciplines could connect. The shipped evidence here is narrower. Look at the station source around `totals`, `pause` and `flag`. A count can be positive while the station has paused orders or needs a stock check. The software cannot see an unrecorded sale by itself.
+These custom agent definitions describe responsibilities that can be assigned separately. The person directing the work can ask for an independent challenge or keep a simple change with one owner. Five definitions do not prove five people or agents worked on any particular task.
 
-### What a reference adds
+## What a skill does, and what a reference adds
 
-A guide describes a job. A reference helps with a particular decision inside it. These are original examples of what the reference topics can help someone ask, with no private text or installation required.
+A role says who is responsible. A skill gives them a repeatable way to do a job. A reference helps them check a particular detail. These original examples illustrate the topics without distributing the studio’s private instructions.
 
-- **Customer journeys** • A transfer succeeds. Who still has to find a person to carry the cylinder?
-- **Motion and progress** • If a location update stops, would the moving marker imply progress we cannot verify?
-- **Checking a visual** • Do the two receipts show the same time, or does one include a later visit?
-- **Incident response** • If a customer has their money and no cylinder, who keeps the case open?
+| When the owner says… | A skill could help by… | A useful reference question |
+|---|---|---|
+| “I have an idea.” | Project inception turns the idea into a small test. | What does the customer already do instead? |
+| “Find out what works.” | Deep research separates claims from evidence. | Did two articles use the same underlying source? |
+| “Make this easier.” | Experience design follows the person past the first click. | Where can someone recover without starting over? |
+| “Show me what changed.” | Research visuals and motion make a comparison readable. | Are both views showing the same time and units? |
+| “Build it.” | Ticket planning and engineering turn an approved choice into a behaviour. | What happens if the connection breaks halfway through? |
+| “Can we launch?” | Review and release checks examine evidence and recovery. | Who can stop the rollout if it fails? |
+| “Should I spend more?” | Growth measurement follows orders through cancellations. | How many people actually received what they paid for? |
 
-The December 2026 inventory describes 21 work guides, 58 reference materials plus two attribution files, and five role definitions. A product lead chooses the question, a designer considers the person using it, an architect decides where the authoritative record lives, an engineer implements it and a reviewer tries to find a counterexample. These are responsibilities. The inventory cannot establish that five people or agents did this project.
+The [December 2026 studio record](studio/StratOS.json) describes 21 work guides, 58 supporting materials, two attribution files and five specialist role definitions. It groups the work across research, project delivery, design, film, software, quality, communication and growth. These resources help organise work. They cannot supply missing evidence, access to accounts or a guarantee of commercial success.
 
-For a different illustration, imagine spending ₦90,000 to attract 120 orders. That looks like ₦750 each. Remove 20 cancelled and 10 other refunded orders and the figure becomes ₦1,000 for each of 90 remaining orders. Even those still need a delivery check. This fictional example shows why someone might reconsider spending more. See the retail example in [the evidence record](studio/StratOS.json).
+## A second example outside the clinic
+
+A shop spends ₦90,000 on a promotion. It records 120 orders, 20 cancellations and 10 other refunds. The original dashboard says ₦750 per recorded order. The owner is considering spending more.
+
+    120 recorded → 90 remaining → fulfilled count unknown
+    ₦750 each    → ₦1,000 each → cost per fulfilment unknown
+
+A reviewer checks for overlapping exclusions. The person planning the campaign asks for fulfilled orders and distinct new customers. Without those figures the shop cannot calculate acquisition cost per new customer. A human decides whether to wait or run a smaller experiment.
+
+Both examples are fictional. One concrete connection to Refuel Run is the reported check that reversing the order of a refund and a cylinder return keeps the remaining obligation open. That local result is narrower than a live delivery. StratOS is separate from the venture. No transfer of the studio, staff or access rights is implied.
